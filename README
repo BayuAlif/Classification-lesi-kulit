@@ -1,0 +1,64 @@
+# 🧠 AI-Based Skin Lesion Classification for Early Skin Disease Detection
+
+> Final Project – Awarded 1st Place in AI Lab Telkom University  
+> Deep Learning + Generative AI for early skin lesion screening
+
+## 📌 Overview
+
+This project was developed as a final course project focused on early detection of skin diseases through automated skin lesion image classification.
+
+To address limited access to dermatologists and low public awareness, we designed an intelligent screening system using a Convolutional Neural Network (CNN) trained on the HAM10000 dataset. The model was further integrated with Gemini API to generate user-friendly explanations and early screening recommendations.
+
+## 🚀 Key Features
+
+- 📷 Upload lesion image for prediction
+- 🧠 CNN-based multiclass classification
+- ⚖️ Handled class imbalance using:
+  - Data Augmentation
+  - Class Weights
+  - Resampling
+- 🤖 Gemini API for understandable AI explanations
+- 📊 Interactive Streamlit dashboard
+- 👥 Developed by a 2-person team
+
+## 🛠️ Tech Stack
+
+- Python
+- TensorFlow / Keras
+- CNN
+- Streamlit
+- Gemini API
+- NumPy / Pandas / Matplotlib
+
+## 📂 Dataset
+
+- **HAM10000**  
+  Benchmark dataset containing dermatoscopic images of common pigmented skin lesions.
+
+## 📈 Results
+
+- Accuracy: **62%**
+- Stable training convergence
+- Better recall on minority classes through balancing strategies
+
+> In medical datasets, balanced prediction performance and recall are often more important than raw accuracy.
+
+## 🏆 Recognition
+
+🥇 **Ranked 1st Place among final projects in AI Lab, Telkom University**
+
+## 👨‍💻 Contributors
+
+- **Bayu Alif Aryo Wiputra**
+- **Achmad Baihaqie Wibowo**
+
+## 🔮 Future Improvements
+
+- Transfer Learning (EfficientNet / ResNet)
+- Explainable AI (Grad-CAM)
+- Mobile deployment
+- Performance optimization
+
+## ⚠️ Disclaimer
+
+This project is intended for educational and early screening purposes only, not as a medical diagnosis tool.
